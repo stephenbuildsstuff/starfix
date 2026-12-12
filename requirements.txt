@@ -1,0 +1,4 @@
+# Python packages Starfix adds inside its own venv (pure Python). pygame comes from the system's packages
+# (install.sh asks apt for it), or from PyPI when the system has none.
+pmtiles==3.8.2
+python-xlib==0.33

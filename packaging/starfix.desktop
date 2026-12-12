@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Starfix
+GenericName=Field Map
+Comment=Offline map with GPS, tracks, TAK and mesh nodes
+Exec=@BINDIR@/starfix
+Icon=@PREFIX@/starfix.png
+Terminal=false
+Categories=Utility;Maps;Education;
+Keywords=map;gps;offline;tak;mesh;meshtastic;meshcore;
+StartupWMClass=Starfix

@@ -1,0 +1,7 @@
+# maps are made with tools/get-map.sh; never committed
+maps/
+*.pmtiles
+venv/
+shots/
+__pycache__/
+*.pyc
